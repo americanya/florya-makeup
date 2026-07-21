@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florya Make Up</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff7f9;
+color:#333;
+}
+
+header{
+background:#5d1f39;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+color:#d4af37;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(#5d1f39,#8c3b63);
+color:white;
+}
+
+.hero h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.botao{
+display:inline-block;
+background:#d4af37;
+padding:15px 35px;
+color:#5d1f39;
+font-weight:bold;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.botao:hover{
+transform:scale(1.05);
+}
+
+.categorias{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:50px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#5d1f39;
+}
+
+footer{
+background:#5d1f39;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:18px;
+border-radius:50%;
+text-decoration:none;
+font-size:24px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Floryya Make Up</h1>
+
+<nav>
+
+<a href="#">Início</a>
+
+<a href="#">Produtos</a>
+
+<a href="#">Promoções</a>
+
+<a href="#">Contato</a>
+
+<a href="#">Carrinho 🛒</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Beleza que floresce em você 🌸</h2>
+
+<p>Maquiagens, Skincare e Acessórios com qualidade e preço justo.</p>
+
+<a class="botao" href="#">Comprar Agora</a>
+
+</section>
+
+<section class="categorias">
+
+<div class="card">
+
+<h3>💄 Maquiagem</h3>
+
+<p>Gloss, batons, bases, blush e muito mais.</p>
+
+</div>
+
+<div class="card">
+
+<h3>✨ Skincare</h3>
+
+<p>Cuide da sua pele todos os dias.</p>
+
+</div>
+
+<div class="card">
+
+<h3>👜 Acessórios</h3>
+
+<p>Tornozeleiras, necessaires e muito mais.</p>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Linha Premium</h3>
+
+<p>Produtos selecionados.</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Floryya Make Up</h2>
+
+<p>📍 Praça São João - Bairro Nova Esperança</p>
+
+<p>Salvador - BA</p>
+
+<p>🕘 Segunda a Sábado | 09:00 às 19:00</p>
+
+<p>📱 WhatsApp: (71) 98211-6656</p>
+
+<p>Instagram: @floryamakeup10</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5571982116656">💬</a>
+
+</body>
+
+</html>
